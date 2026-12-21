@@ -69,6 +69,26 @@ claude mcp add --transport http skimbly https://skimbly.com/mcp \
 </details>
 
 <details>
+<summary><b>Cline</b></summary>
+<br>
+
+Add the server to <code>cline_mcp_settings.json</code> with your API key. Agents can follow <a href="llms-install.md">llms-install.md</a>.
+
+```json
+{
+  "mcpServers": {
+    "skimbly": {
+      "type": "streamableHttp",
+      "url": "https://skimbly.com/mcp",
+      "headers": { "Authorization": "Bearer skm_your_key" }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
 <summary><b>Cursor and other MCP apps</b></summary>
 <br>
 
