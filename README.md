@@ -17,6 +17,11 @@
 </p>
 
 <p align="center">
+  <a href="https://mcptry.com/servers/com.skimbly/skimbly"><img src="https://mcptry.com/badge/com.skimbly/skimbly" alt="Skimbly on mcptry: live status and score" height="20"></a>
+  <a href="https://glama.ai/mcp/connectors/com.skimbly/skimbly"><img src="https://glama.ai/mcp/connectors/com.skimbly/skimbly/badges/score.svg" alt="Skimbly MCP connector on Glama" height="20"></a>
+</p>
+
+<p align="center">
   <img src="assets/networks.png" alt="Bluesky, LinkedIn, Threads, Facebook, Instagram, Pinterest and X" width="560">
 </p>
 
@@ -154,6 +159,10 @@ Add the server to your app's MCP settings with your API key as a header:
 ## Plans
 
 Every plan includes the MCP server and the API. Plans start at $21 a month, with a 7-day free trial and no card needed. See [skimbly.com/pricing](https://skimbly.com/pricing).
+
+## Licence
+
+The text and configuration in this repository are under the [MIT licence](LICENSE). The Skimbly name, logo and the artwork in `assets/` are not: they stay the property of Skimbly and may not be reused without permission.
 
 ## Support
 
