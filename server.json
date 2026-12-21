@@ -3,12 +3,25 @@
   "name": "com.skimbly/skimbly",
   "title": "Skimbly",
   "description": "Write, schedule and publish social media posts to seven networks from your AI assistant.",
-  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/ksparth12/skimbly-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
   "websiteUrl": "https://skimbly.com/api#mcp",
   "icons": [
-    { "src": "https://skimbly.com/icons/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    {
+      "src": "https://skimbly.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://skimbly.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://skimbly.com/mcp"
+    }
   ]
 }
